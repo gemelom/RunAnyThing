@@ -1,0 +1,10 @@
+[submodule "ratbench/third_party/Repo2Run"]
+	path = ratbench/third_party/Repo2Run
+	url = https://github.com/gemelom/Repo2Run
+	branch = main
+    ignore = all
+[submodule "ratbench/third_party/installamatic"]
+	path = ratbench/third_party/installamatic
+	url = https://github.com/DragoninBed/installamatic
+	branch = main
+    ignore = all
